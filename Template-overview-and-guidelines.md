@@ -5,7 +5,8 @@ A single template can have several files, there are not a fixed structure to res
 * Some functions can refer to some files eventually located into the _inc_ subdirectory: if they do not exists the function will not work.
 
 A complete template can follow this guidelines:
-`/index.php <-- template for pages
+<pre>
+/index.php <-- template for pages
 /home.php <-- template for the home page
 /news.php <-- news
 /photogallery.php <-- photogallery
@@ -15,4 +16,4 @@ A complete template can follow this guidelines:
 /inc/header.php <-- default header
 /inc/footer.php <-- default footer
 /inc/menu.php <-- default menu structure
-`
+</pre>
