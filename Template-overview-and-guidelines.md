@@ -6,14 +6,14 @@ A single template can have several files, there are not a fixed structure to res
 
 A complete template can follow this guidelines:
 <pre>
-/index.php <- template for pages
-/home.php <- template for the home page
-/news.php <- news
-/photogallery.php <- photogallery
-/shop.php <- e-commerce
-/cart.php <- cart
-/private.php <- private area
-/inc/header.php <- default header
-/inc/footer.php <- default footer
-/inc/menu.php <- default menu structure
+/index.php -> template for pages
+/home.php -> template for the home page
+/news.php -> news
+/photogallery.php -> photogallery
+/shop.php -> e-commerce
+/cart.php -> cart
+/private.php -> private area
+/inc/header.php -> default header
+/inc/footer.php -> default footer
+/inc/menu.php -> default menu structure
 </pre>
