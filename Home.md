@@ -1,3 +1,6 @@
-Welcome to the orichalcum developers documentation!
+Welcome to the Orichalcum developers documentation!
 
-1. [Template overview and guidelines](https://github.com/kalamun/orichalcum/wiki/Template-overview-and-guidelines)
+I'm working on Orichalcum 3, that is completely rewritten from scratch, so I'm rewriting the documentation.
+
+## Database
+[See how to directly interact with db](database-api)
